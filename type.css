@@ -19,6 +19,31 @@ small, .step small, .group-link small, .photo-meta small,
 .project-name, .toast { font-size: 14px; }
 .photo-meta { gap: 10px; flex-wrap: wrap; }
 .group-link { min-height: 80px; }
+/* Keep the complete source frame visible at every card width and breakpoint. */
+.image-wrap > img,
+.tone-samples img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 680 / 405;
+  object-fit: contain;
+}
+.photo-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+.photo-grid:has(> .photo-card:only-child) {
+  max-width: 960px;
+}
+.group-thumb img,
+.filmstrip img,
+.comparison-image img {
+  object-fit: contain;
+}
+.comparison-image {
+  aspect-ratio: 680 / 405;
+}
+@media (max-width: 650px) {
+  .photo-grid { grid-template-columns: minmax(0, 1fr); }
+}
 @media (max-width: 600px) {
   .step div { font-size: 14px; line-height: 1.5; }
   .step small { display: none; }
