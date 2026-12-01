@@ -19,6 +19,8 @@ small, .step small, .group-link small, .photo-meta small,
 .project-name, .toast { font-size: 14px; }
 .photo-meta { gap: 10px; flex-wrap: wrap; }
 .group-link { min-height: 80px; }
+.result-actions { display: flex; justify-content: flex-end; margin-top: 24px; }
+.section-heading h2 { margin-bottom: 0; }
 /* Keep the complete source frame visible at every card width and breakpoint. */
 .image-wrap > img,
 .tone-samples img {
