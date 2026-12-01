@@ -1,0 +1,28 @@
+/* Readable type sizes across the desktop and mobile showcase. */
+body { font-size: 16px; }
+button, .step, .step div, .sidebar-title, .group-link b,
+.photo-meta b, .photo-meta button, .result-file, .crop-toggle,
+.pane-top, .tone-card button, .filmstrip span, .delivery-card button,
+.config-row, .info-list, .ai-action-grid button { font-size: 14px; }
+.page-heading p, .section-heading p, .classification-note p,
+.delivery-card p, dialog > p { font-size: 16px; line-height: 1.7; }
+small, .step small, .group-link small, .photo-meta small,
+.sidebar-title span, .sidebar-bottom small, .review-note small,
+.tone-header small, .tone-samples small, .result-caption small,
+.pane-top small, .brand small, .ai-summary small,
+.ai-action-grid small, footer, .demo-notice, .demo-chip,
+.image-badge, .target-tag, .eyebrow, .inline-demo, .status-label,
+.sample-label, .settings-notice, .bottom-note, .summary-note {
+  font-size: 12px; line-height: 1.6;
+}
+.review-note, .sidebar-bottom, .summary, .result-caption,
+.project-name, .toast { font-size: 14px; }
+.photo-meta { gap: 10px; flex-wrap: wrap; }
+.group-link { min-height: 80px; }
+@media (max-width: 600px) {
+  .step div { font-size: 14px; line-height: 1.5; }
+  .step small { display: none; }
+  .demo-notice { flex-wrap: wrap; }
+  .ai-action-grid { grid-template-columns: 1fr; }
+  .ai-summary { flex-wrap: wrap; }
+}

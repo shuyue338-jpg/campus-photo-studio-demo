@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Photo Studio 学院摄影工作台公开展示版。以示例插画演示内容选留、灯光分类、AI 调色与人物取景，不上传或处理真实照片。">
+  <meta name="theme-color" content="#17231d">
+  <title>Campus Photo Studio · 公开展示工作台</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./type.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="demo-notice"><span class="demo-chip">PUBLIC DEMO</span><span>公开展示版 · 只使用内置示例，不上传、不处理真实照片</span><button id="about-button">关于此演示</button></div>
+  <header>
+    <div class="brand"><div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h4l2-2h4l2 2h4v13H4z"/><circle cx="12" cy="12" r="4"/></svg></div><div><strong>Campus Photo Studio</strong><small>学院活动摄影工作台</small></div></div>
+    <div class="header-tools"><span class="project-name"><span class="folder-icon">▤</span> 设计学院 · 学术交流会 <span class="sample-label">示例</span></span><button class="ghost-button" id="reset-button">重置演示</button><button class="settings-button" id="settings-button"><span aria-hidden="true">⚙</span>付费 AI 设置</button></div>
+  </header>
+  <nav class="steps" aria-label="演示流程">
+    <button class="step active" data-step="0"><span>1</span><div>相似内容选留<small>每组留下最合适的一张</small></div></button>
+    <i></i><button class="step" data-step="1"><span>2</span><div>灯光与色调分类<small>找到喜欢的色彩方向</small></div></button>
+    <i></i><button class="step" data-step="2"><span>3</span><div>统一色调与取景<small>预览整批照片的表现</small></div></button>
+  </nav>
+  <main id="main-content"></main>
+  <footer><div><span class="footer-mark">◈</span> 让判断留给摄影师，让重复操作更轻松。</div><span>纯静态页面 · 无后端 · 无付费调用</span></footer>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <dialog id="info-dialog"><div class="dialog-heading"><h2>关于公开展示版</h2><button class="close-dialog" aria-label="关闭">×</button></div><p>这里展示 Campus Photo Studio 的界面与使用流程。</p><p>你可以切换内容组、选择示例照片、查看灯光分类、切换目标色调和人物取景示意。画面为程序绘制的示例插画，所有结果都是演示数据。</p><div class="info-list"><span>不接收真实照片</span><span>不保存 API 密钥</span><span>不调用 AI 服务</span><span>不部署处理后端</span></div><p class="muted">照片处理需在另行运行的本机完整版中进行。本页面不包含用户原片或私人数据。</p></dialog>
+  <dialog id="settings-dialog"><div class="dialog-heading"><div><span class="eyebrow">AI WORKSPACE</span><h2>付费 AI 设置 · 界面示意</h2></div><button class="close-dialog" aria-label="关闭">×</button></div><div class="settings-notice">演示页面不会收集密钥，也不会产生费用。</div><div class="ai-summary"><div class="ai-symbol">✧</div><div><strong>AI 辅助 <span class="status-label">演示数据</span></strong><small>内容理解、灯光判断、调色参数与人物取景</small></div><span class="quota">今日调用 <b>0 <small>/ 5</small></b></span></div><div class="ai-action-grid"><button data-demo-action="0"><span>▧</span>内容分组<small>查看相近内容示例</small></button><button data-demo-action="1"><span>☼</span>灯光分类<small>查看分类界面示例</small></button><button data-demo-action="2"><span>✧</span>AI 调色与取景<small>查看对比界面示例</small></button></div><details><summary>接口与密钥配置示意</summary><div class="config-row"><span>模型</span><b>视觉大模型（示例）</b></div><div class="config-row"><span>API Key</span><b>展示版不提供密钥输入</b></div><div class="config-row"><span>照片传输</span><b>未启用</b></div></details></dialog>
+  <noscript>请启用 JavaScript 以体验静态界面演示。本页面不处理真实照片。</noscript>
+</body>
+</html>
