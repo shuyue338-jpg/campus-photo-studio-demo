@@ -1,10 +1,30 @@
-# Campus Photo Studio — Public showcase
+# Campus Photo Studio · 展示版
 
-Static, interactive UI demonstration only. Open `index.html` or the published GitHub Pages URL.
+[打开在线展示](https://shuyue338-jpg.github.io/campus-photo-studio-demo/)
 
-- No backend, photo upload, AI requests or API-key entry.
-- All illustrations are procedural SVG examples, not private photos.
-- Choices, color categories and framing previews are illustrative, browser-local state.
-- No cookies, analytics or persistent storage.
+学院活动摄影工作台的静态界面演示，使用内置插画展示三个步骤：
 
-The full desktop/local application is maintained separately. This public repository contains only the standalone showcase files.
+1. 相近内容分组与人工选留。
+2. 灯光分类与目标色调选择。
+3. 统一色调和人物取景的对比预览。
+
+所有交互只改变当前页面状态。不接收真实照片，不保存密钥，不调用 AI，无后端、统计服务或持久化存储。
+
+## 本地查看
+
+直接打开 `index.html`，无需安装依赖或执行构建。
+
+也可以将本目录中的六个文件原样放到静态网站目录，保留文件之间的相对路径。GitHub Pages 使用 `main` 分支的根目录发布。
+
+## 文件
+
+| 文件 | 内容 |
+| --- | --- |
+| `index.html` | 页面结构、导航和设置弹窗 |
+| `app.js` | 示例插画和演示交互 |
+| `style.css` | 基础布局和颜色 |
+| `type.css` | 字号、完整画面和响应式补充 |
+| `.nojekyll` | GitHub Pages 静态标记 |
+| `README.md` | 本说明 |
+
+完整的照片处理程序在本机运行，独立维护。此公开仓库仅包含展示页。
